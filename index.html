@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <main>
+        <div class="alert">
+            <h1>Welcome to the Test Document</h1>
+            <p>This is a sample paragraph to demonstrate the HTML structure.</p>
+            <button id="alertButton">Click Me!</button>
+        </div>
+        <div class="prompt">
+            <h2>Prompt Section</h2>
+            <p>This section is for prompts and additional information.</p>
+            <p>We would be adding two values together using prompt</p>
+            <button id="promptButton">Click Me!</button>
+        </div>
+        <div id="styling">
+            <h2>Styling Section</h2>
+            <p>This section demonstrates styling using Javascript.</p>
+            <button id="styleButton">Click Me!</button>
+        </div>
+        <div class="lists">
+            <h2>List Section</h2>
+            <p>This section contains an unordered list which would be created using javascript.<br> I would input my
+                list and add it to the list below using JavaScript</p>
+            <input type="text" id="listInput" placeholder="Enter list item">
+            <button id="listButton">Add to List</button>
+            <ol id="itemList"></ol>
+            <p id="listNumb"></p>
+        </div>
+        <div class="extra">
+            <h2>Extra Interactions</h2>
+            <p>Try these additional JavaScript features:</p>
+            <div>
+                <input type="text" id="reverseInput" placeholder="Type text to reverse">
+                <button id="reverseButton">Reverse Text</button><br>
+                <span id="reverseResult"></span>
+            </div>
+            <div style="margin-top:1em;">
+                <button id="toggleListButton"></button>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; <span id="date"></span> Test Document</p>
+    </footer>
+</body>
+
+</html>

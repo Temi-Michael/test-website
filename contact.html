@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Test Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <main>
+        <div class="alert">
+            <h1>Contact Us</h1>
+            <p>
+                Have questions or feedback? Fill out the form below or reach out via email.
+            </p>
+        </div>
+        <div class="prompt">
+            <form id="contactForm" style="max-width:400px;">
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="4" required style="width:100%;"></textarea><br><br>
+                <button type="submit">Send Message</button>
+                <p id="formResult" style="margin-top:1em;color:green;"></p>
+            </form>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; <span id="date"></span> Test Document</p>
+    </footer>
+    <script>
+        document.getElementById("date").textContent = new Date().getFullYear();
+        document.getElementById("contactForm").onsubmit = function (e) {
+            e.preventDefault();
+            document.getElementById("formResult").textContent = "Thank you for contacting us!";
+            this.reset();
+        };
+    </script>
+</body>
+
+</html>

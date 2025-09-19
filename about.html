@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Test Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <main>
+        <div class="alert">
+            <h1>About This Project</h1>
+            <p>
+                This webpage is designed as a learning tool for practicing and understanding JavaScript, HTML, and CSS.
+                It demonstrates interactive features such as alerts, prompts, dynamic lists, and more.
+            </p>
+            <ul>
+                <li>Learn how to use JavaScript for user interaction</li>
+                <li>Practice DOM manipulation</li>
+                <li>Experiment with styling and dark mode</li>
+                <li>Try out extra features like reversing text and toggling sections</li>
+            </ul>
+        </div>
+        <div class="prompt">
+            <h2>Who Made This?</h2>
+            <p>
+                This project was created as part of a Summer Tech class to help students get hands-on experience with
+                web development.
+            </p>
+        </div>
+        <form id="contactForm">
+            <label for="email">Subscribe to our newsletter:</label>
+            <input type="email" id="email" name="email" required>
+            <input type="submit" value="Subscribe">
+            <div id="formResult" style="display:none;"></div>
+        </form>
+    </main>
+    <footer>
+        <p>&copy; <span id="date"></span> Test Document</p>
+    </footer>
+    <script>
+        document.getElementById("date").textContent = new Date().getFullYear();
+
+        // Form submission handler
+        document.getElementById("contactForm").addEventListener("submit", function (event) {
+            event.preventDefault();
+            const email = document.getElementById("email").value;
+            document.getElementById("formResult").textContent = "Thank you for subscribing, " + email + "!";
+            document.getElementById("formResult").style.display = "block";
+            this.reset();
+        });
+    </script>
+</body>
+
+</html>
